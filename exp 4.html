@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hotel Room Booking Form</title>
+<style>
+body{font-family:Arial,sans-serif;background:#f5f5f5}
+form{width:min(420px,90%);margin:30px auto;padding:20px;border:2px solid #333;background:white;text-align:center}
+label{display:inline-block;width:135px;text-align:right;margin:7px}
+input,select{margin:5px;padding:4px} textarea{width:90%;height:65px}
+</style></head><body>
+<form action="#" method="get">
+<h2>Hotel Room Booking Form</h2>
+<label for="name">Full Name:</label><input id="name" name="name" type="text" required><br>
+<label for="email">Email:</label><input id="email" name="email" type="email" required><br>
+<label for="phone">Phone:</label><input id="phone" name="phone" type="tel"><br>
+<label for="checkin">Check-in Date:</label><input id="checkin" name="checkin" type="date" required><br>
+<label for="checkout">Check-out Date:</label><input id="checkout" name="checkout" type="date" required><br>
+<label for="room">Room Type:</label><select id="room" name="room"><option>Single Room</option><option>Double Room</option><option>Deluxe Room</option></select><br>
+<label for="guests">Number of Guests:</label><input id="guests" name="guests" type="number" min="1" max="10" value="1"><br>
+<p><label for="request">Special Requests:</label><br><textarea id="request" name="request"></textarea></p>
+<button type="submit">Book Now</button> <button type="reset">Reset Form</button>
+</form></body></html>
